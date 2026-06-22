@@ -1,0 +1,13 @@
+1. The dataset contains 891 passengers and 12 columns.
+
+2. More passengers did not survive than survived.
+
+3. Male passengers were more numerous than female passengers.
+
+4. Female passengers had a higher survival rate than male passengers.
+
+5. Passenger class affected survival chances. First-class passengers had better survival outcomes compared to second-class and third-class passengers.
+
+6. Most passengers were between 20 and 40 years old.
+
+7. The correlation heatmap shows that passenger class and fare had noticeable relationships with survival.
